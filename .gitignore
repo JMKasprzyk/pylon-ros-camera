@@ -1,0 +1,15 @@
+ros2_gp_ws/build/
+ros2_gp_ws/install/
+ros2_gp_ws/log/
+
+**/_pycache_/
+**/*._pyc
+
+# ignore rosbags
+datasets/
+    *.db3
+    *.mcap
+    *.bag
+    *.bag.active
+EOF
+
