@@ -1,0 +1,3 @@
+[submodule "ros2_gp_ws/src/small_gicp"]
+	path = ros2_gp_ws/src/small_gicp
+	url = https://github.com/koide3/small_gicp.git
