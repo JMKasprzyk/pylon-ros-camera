@@ -1,3 +1,13 @@
 [submodule "ros2_gp_ws/src/external/small_gicp"]
 	path = ros2_gp_ws/src/external/small_gicp
 	url = https://github.com/koide3/small_gicp.git
+[submodule "ros2_gp_ws/src/external/ars548_ros"]
+	path = ros2_gp_ws/src/external/ars548_ros
+	url = https://github.com/robotics-upo/ars548_ros.git
+[submodule "ros2_gp_ws/src/external/pylon_ros2_camera"]
+	path = ros2_gp_ws/src/external/pylon_ros2_camera
+	url = https://github.com/JMKasprzyk/pylon-ros-camera.git
+	branch = gp-humble-compatible
+[submodule "ros2_gp_ws/src/external/oxts_ros2_driver"]
+	path = ros2_gp_ws/src/external/oxts_ros2_driver
+	url = https://github.com/OxfordTechnicalSolutions/oxts_ros2_driver.git

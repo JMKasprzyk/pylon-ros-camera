@@ -5,11 +5,23 @@ ros2_gp_ws/log/
 **/_pycache_/
 **/*._pyc
 
-# ignore rosbags
-datasets/
-    *.db3
-    *.mcap
-    *.bag
-    *.bag.active
+# ignore raw rosbags
+datasets/raw_bags/
+datasets/**/*.db3
+datasets/**/*.mcap
+datasets/**/*.bag
+datasets/**/*.bag.active
 EOF
+
+# ignore dev C++ builds
+dev/**/build*/
+dev/**/CMakeFiles/
+dev/**/CMakeCache.txt
+dev/**/complie_commands.json
+
+# python ignores
+dev/python/**/.venv/
+dev/python/**/.pytest_cache/
+*.png
+*.pdf
 
