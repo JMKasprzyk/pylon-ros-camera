@@ -1,0 +1,6 @@
+[submodule "ros2_gp_ws/src/external/ars548_ros"]
+	ignore = dirty
+[submodule "ros2_gp_ws/src/external/oxts_ros2_driver"]
+	ignore = dirty
+[submodule "ros2_gp_ws/src/external/small_gicp"]
+	ignore = dirty
